@@ -81,18 +81,17 @@
   <section class="bg-base-100 py-8">
     <div class="container px-6 mx-auto">
       <div class="flex flex-wrap justify-center">
-          <div class="flex flex-row gap-x-4 gap-y-8 basis-md lg:basis-xl">
-            <!-- C -->
-            <div class="">
-                <img class="w-full h-auto object-cover" src="src/image/hem/fot.jpg" alt="Detalj ur ikon: fötter i sandaler">
+          <!-- Below lg: both images uncropped at equal height. From lg: they stretch to the
+               text column's height; the feet are trimmed slightly at the sides to fit. -->
+          <div class="flex flex-row items-start lg:items-stretch gap-4 basis-md lg:basis-xl">
+            <div class="basis-0 grow-[1.475] lg:grow-[1.234] lg:relative">
+                <img class="block w-full h-auto lg:absolute lg:inset-0 lg:h-full object-cover object-[30%_50%]" src="src/image/hem/fot.jpg" alt="Detalj ur ikon: fötter i sandaler">
             </div>
-            
-            <!-- D -->
-            <div class="">
-                <img class="w-full h-auto object-cover" src="src/image/hem/hand.jpg" alt="Detalj ur ikon: händer">
+            <div class="basis-0 grow-[0.781] lg:relative">
+                <img class="block w-full h-auto lg:absolute lg:inset-0 lg:h-full object-cover" src="src/image/hem/hand.jpg" alt="Detalj ur ikon: händer">
             </div>
           </div>
-          
+
         <div class="pt-6 lg:pt-0 lg:pl-4 basis-md lg:basis-xs">
           <h2 class="text-3xl text-gray-800 leading-none mb-6">Hantverket</h2>
           <p class="text-gray-600 mb-8">Ikonmåleri är en mycket gammal konstform. Ordet ikon kommer från det grekiska ordet eikon som betyder just bild eller avbild. De äldsta bevarade bilderna av Jesus, Maria och andra heliga personer målades redan under det första århundradet efter Kristus...</p>
