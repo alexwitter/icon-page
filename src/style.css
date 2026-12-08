@@ -1,24 +1,14 @@
 @import "tailwindcss";
 @plugin "daisyui" {
   themes: autumn --default;
-  root: ":root";
-  include: ;
-  exclude: ;
-  prefix: "";
-  logs: true;
-}
-
-@theme {
-  --spacing: 4px; 
-
 }
 
 @layer components {
   .gallery{
     @apply grid;
-    @apply gap-x-4; 
+    @apply gap-x-4;
     @apply gap-y-8;
-    
+
   }
   /* media box */
   .gallery div {
@@ -28,20 +18,19 @@
   }
   /* image */
   .gallery div img {
-    @apply cursor-pointer;       
+    @apply cursor-pointer;
     @apply transition-opacity;
     @apply duration-300;
     @apply ease-in-out;
     @apply transform;
     @apply hover:opacity-50;
 
-
   }
   /* caption */
   .gallery div div {
     @apply overflow-x-hidden;
-    @apply text-center; 
-    @apply bg-base-100;      
+    @apply text-center;
+    @apply bg-base-100;
     @apply p-4;
     @apply mt-2;
 
@@ -49,12 +38,12 @@
 
   .gallery-box{
     @apply gap-4;
-    
+
   }
 
   .gallery-box div {
     @apply shadow-lg;
-    @apply border-4; 
+    @apply border-4;
     @apply border-white;
   }
 
@@ -63,7 +52,6 @@
     @apply object-cover;
     @apply object-top;
   }
-
 
 }
 
@@ -77,10 +65,8 @@
   font-family: "Crimson Text", serif;
   font-weight: 400;
   font-style: normal;
-  
+
 }
-
-
 
 .btn {
   @apply rounded-none;
@@ -90,8 +76,10 @@
   @apply hover:text-white;
 }
 
-.btn-nav {
-
+/* Outline buttons follow the surrounding text colour (as with daisyUI 5.0) */
+.btn-outline {
+  color: inherit;
+  --btn-border: currentColor;
 }
 
 .btn-nav a {
@@ -115,9 +103,6 @@
   @apply lg:w-8;
 }
 
-
-
-
 .playwrite {
   font-family: "Playwrite IN", serif;
   font-optical-sizing: auto;
@@ -132,28 +117,13 @@
   font-style: normal;
 }
 
-.crimson-text-regular {
-  font-family: "Crimson Text", serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.serif-font {
-  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
-      
 #menu-toggle:checked + #menu {
   display: block;
 }
 
-
-
 #myModal {
   touch-action: pan-y pinch-zoom;
 }
-
-
-
 
 /* FORM */
 
@@ -170,7 +140,6 @@
   display: block;
 }
 
-.is-invalid,
 .was-validated :invalid {
   border-color: #dc3545;
 }
